@@ -13,7 +13,7 @@
   <img src="docs/img/gameplay.gif" alt="A game of TriKing in progress, with a diagonal piece falling" width="320">
 </p>
 
-The game is on [itch.io](https://triking.itch.io/triking) and runs in the browser on a laptop or a phone. About 500 people have played it, and a Tetris World Champion played it and wrote a review. This repository holds the full source, and the web build is attached to each [release](https://github.com/pragyaangaur/TriKing/releases).
+The game is on [itch.io](https://triking.itch.io/triking) and runs in the browser on a laptop or a phone. About 500 people have played it, and a Tetris World Champion played it and wrote a review. This repository holds the full source, and the web build is attached to each [release](https://github.com/pragyaangaur/triking/releases).
 
 ## Why it is hard
 
@@ -82,7 +82,7 @@ The project uses Godot 4.6 with the compatibility renderer, a 600 by 800 viewpor
 
 ## Run it
 
-The easiest way is the [itch.io page](https://triking.itch.io/triking). To run a release, download `TriKing-web.zip` from the [releases page](https://github.com/pragyaangaur/TriKing/releases), unzip it, and serve the folder over HTTP, because browsers do not run WebAssembly from a `file://` address.
+The easiest way is the [itch.io page](https://triking.itch.io/triking). To run a release, download `TriKing-web.zip` from the [releases page](https://github.com/pragyaangaur/triking/releases), unzip it, and serve the folder over HTTP, because browsers do not run WebAssembly from a `file://` address.
 
 ```bash
 python3 -m http.server -d TriKing-web 8000
